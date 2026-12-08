@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="111" viewBox="0 0 760 111">
+  <title>1 star earned across original public repositories</title>
+  <rect x="1" y="1" width="758" height="109" rx="15" fill="#111b2d" stroke="#425975" stroke-width="2"/>
+  <g font-family="monospace">
+    <path d="M303 23v65" stroke="#425975"/>
+    <text x="32" y="44" fill="#e1edfc" font-size="17">Stars earned</text>
+    <text x="32" y="81" fill="#ffd47c" font-size="31" font-weight="bold">* 1</text>
+    <text x="336" y="52" fill="#f8fbff" font-size="18">sugrob-macos</text>
+    <text x="720" y="52" fill="#ffd47c" font-size="18" text-anchor="end">1</text>
+  </g>
+</svg>

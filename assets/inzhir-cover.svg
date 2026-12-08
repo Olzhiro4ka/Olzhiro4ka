@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="246" viewBox="0 0 760 246">
+  <title>Inzhir with two ASCII figs</title>
+  <rect x="1" y="1" width="758" height="244" rx="15" fill="#111b2d" stroke="#425975" stroke-width="2"/>
+  <g font-family="monospace">
+  <path fill="none" stroke="#425975" d="M37 200H364"/>
+  <text x="34" y="137" fill="#f8fbff" font-size="82" font-weight="700" letter-spacing="-3">inzhir</text>
+  <text x="39" y="177" fill="#c5d5ec" font-size="15">analytics / systems / ML / LLMs</text>
+  <text x="661.4 666.2 671" y="33" font-size="8.4" fill="#d2e394">|/|</text>
+  <text x="661.4 666.2" y="40.04" font-size="8.4" fill="#d2e394">||</text>
+  <text x="656.6 661.4 666.2" y="47.08" font-size="8.4" fill="#d2e394">/|:</text>
+  <text x="651.8 656.6 661.4 666.2" y="54.12" font-size="8.4" fill="#d2e394">!|/!</text>
+  <text x="647 666.2" y="61.16" font-size="8.4" fill="#ad6b93">..</text>
+  <text x="651.8" y="61.16" font-size="8.4" fill="#f0aed1">#</text>
+  <text x="656.6" y="61.16" font-size="8.4" fill="#c083b1">:</text>
+  <text x="661.4" y="61.16" font-size="8.4" fill="#9f729b">:</text>
+  <text x="642.2 666.2" y="68.2" font-size="8.4" fill="#ad6b93">;;</text>
+  <text x="647 651.8" y="68.2" font-size="8.4" fill="#f0aed1">%#</text>
+  <text x="656.6 661.4" y="68.2" font-size="8.4" fill="#9f729b">;:</text>
+  <text x="637.4 666.2" y="75.24" font-size="8.4" fill="#ad6b93">;.</text>
+  <text x="642.2" y="75.24" font-size="8.4" fill="#c083b1">x</text>
+  <text x="647 651.8" y="75.24" font-size="8.4" fill="#f0aed1">+%</text>
+  <text x="656.6 661.4" y="75.24" font-size="8.4" fill="#9f729b">;.</text>
+  <text x="632.6 656.6 661.4 666.2" y="82.28" font-size="8.4" fill="#9f729b">;;..</text>
+  <text x="637.4 651.8" y="82.28" font-size="8.4" fill="#c083b1">+:</text>
+  <text x="642.2 647" y="82.28" font-size="8.4" fill="#f0aed1">++</text>
+  <text x="623" y="89.32" font-size="8.4" fill="#ad6b93">.</text>
+  <text x="627.8 651.8" y="89.32" font-size="8.4" fill="#c083b1">:=</text>
+  <text x="632.6 637.4 642.2 647" y="89.32" font-size="8.4" fill="#f0aed1">+#%%</text>
+  <text x="656.6 661.4 666.2 671" y="89.32" font-size="8.4" fill="#9f729b">;;;.</text>
+  <text x="613.4 680.6" y="96.36" font-size="8.4" fill="#ad6b93">.:</text>
+  <text x="618.2 656.6 661.4 666.2 671 675.8" y="96.36" font-size="8.4" fill="#9f729b">.;;::;</text>
+  <text x="623 647 651.8" y="96.36" font-size="8.4" fill="#c083b1">+++</text>
+  <text x="627.8 632.6 637.4 642.2" y="96.36" font-size="8.4" fill="#f0aed1">+%%%</text>
+  <text x="603.8 685.4" y="103.4" font-size="8.4" fill="#ad6b93">.;</text>
+  <text x="608.6 656.6 661.4 666.2 671 675.8 680.6" y="103.4" font-size="8.4" fill="#9f729b">.:;.;;:</text>
+  <text x="613.4 618.2 647 651.8" y="103.4" font-size="8.4" fill="#c083b1">x==+</text>
+  <text x="623 627.8 632.6 637.4 642.2" y="103.4" font-size="8.4" fill="#f0aed1">+x%##</text>
+  <text x="594.2 599 656.6 661.4 666.2 671 675.8 680.6 685.4 690.2" y="110.44" font-size="8.4" fill="#9f729b">;:;;.:.::.</text>
+  <text x="603.8 608.6 613.4 647 651.8" y="110.44" font-size="8.4" fill="#c083b1">x:=x=</text>
+  <text x="618.2 623 627.8 632.6 637.4 642.2" y="110.44" font-size="8.4" fill="#f0aed1">x+xxxx</text>
+  <text x="695" y="110.44" font-size="8.4" fill="#ad6b93">;</text>
+  <text x="579.8 699.8" y="117.48" font-size="8.4" fill="#ad6b93">:;</text>
+  <text x="584.6 589.4 656.6 661.4 666.2 671 675.8 680.6 685.4 690.2 695" y="117.48" font-size="8.4" fill="#9f729b">...;:;;;...</text>
+  <text x="594.2 599 603.8 642.2 647 651.8" y="117.48" font-size="8.4" fill="#c083b1">=x+::x</text>
+  <text x="608.6 613.4 618.2 623 627.8 632.6 637.4" y="117.48" font-size="8.4" fill="#f0aed1">xx+%%+%</text>
+  <text x="575 579.8 584.6 656.6 661.4 666.2 671 675.8 680.6 685.4 690.2 695 699.8 704.6" y="124.52" font-size="8.4" fill="#9f729b">;.;;;...;:;;.:</text>
+  <text x="589.4 594.2 599 642.2 647 651.8" y="124.52" font-size="8.4" fill="#c083b1">x=x:x+</text>
+  <text x="603.8 608.6 613.4 618.2 623 627.8 632.6 637.4" y="124.52" font-size="8.4" fill="#f0aed1">%#xx++x#</text>
+  <text x="565.4" y="131.56" font-size="8.4" fill="#ad6b93">.</text>
+  <text x="570.2 575 579.8 656.6 661.4 666.2 671 675.8 680.6 685.4 690.2 695 699.8 704.6 709.4" y="131.56" font-size="8.4" fill="#9f729b">.:::;:;..:.;:.:</text>
+  <text x="584.6 589.4 594.2 637.4 642.2 647 651.8" y="131.56" font-size="8.4" fill="#c083b1">:+===+x</text>
+  <text x="599 603.8 608.6 613.4 618.2 623 627.8 632.6" y="131.56" font-size="8.4" fill="#f0aed1">#+xx+x%+</text>
+  <text x="560.6 714.2" y="138.6" font-size="8.4" fill="#ad6b93">;.</text>
+  <text x="565.4 570.2 575 656.6 661.4 666.2 671 675.8 680.6 685.4 690.2 695 699.8 704.6 709.4" y="138.6" font-size="8.4" fill="#9f729b">;.::..;::;;.;:.</text>
+  <text x="579.8 584.6 589.4 608.6 637.4 642.2 647 651.8" y="138.6" font-size="8.4" fill="#c083b1">x:x=x=:=</text>
+  <text x="594.2 599 603.8 613.4 618.2 623 627.8 632.6" y="138.6" font-size="8.4" fill="#f0aed1">x+%x#x#%</text>
+  <text x="555.8" y="145.64" font-size="8.4" fill="#ad6b93">.</text>
+  <text x="560.6 565.4 570.2 656.6 661.4 666.2 671 675.8 680.6 685.4 690.2 695 699.8 704.6 709.4 714.2" y="145.64" font-size="8.4" fill="#9f729b">.;.;...:....:::;</text>
+  <text x="575 579.8 584.6 637.4 642.2 647 651.8" y="145.64" font-size="8.4" fill="#c083b1">=:=::=x</text>
+  <text x="589.4 594.2 599 603.8 608.6 613.4 618.2 623 627.8 632.6" y="145.64" font-size="8.4" fill="#f0aed1">xx+%+x%#%%</text>
+  <text x="555.8 560.6 565.4 570.2 656.6 661.4 666.2 671 675.8 680.6 685.4 690.2 695 699.8 704.6 709.4 714.2" y="152.68" font-size="8.4" fill="#9f729b">.;.::.;..;...:.;.</text>
+  <text x="575 579.8 584.6 632.6 637.4 642.2 647 651.8" y="152.68" font-size="8.4" fill="#c083b1">:=xx::++</text>
+  <text x="589.4 594.2 599 603.8 608.6 613.4 618.2 623 627.8" y="152.68" font-size="8.4" fill="#f0aed1">x%%xx%%#+</text>
+  <text x="555.8 714.2" y="159.72" font-size="8.4" fill="#ad6b93">..</text>
+  <text x="560.6 565.4 570.2 651.8 656.6 661.4 666.2 671 675.8 680.6 685.4 690.2 695 699.8 704.6 709.4" y="159.72" font-size="8.4" fill="#9f729b">::;.::;.:.:;:;.:</text>
+  <text x="575 579.8 584.6 632.6 637.4 642.2 647" y="159.72" font-size="8.4" fill="#c083b1">=x+x:x=</text>
+  <text x="589.4 594.2 599 603.8 608.6 613.4 618.2 623 627.8" y="159.72" font-size="8.4" fill="#f0aed1">x%x#%x#%%</text>
+  <text x="555.8 709.4" y="166.76" font-size="8.4" fill="#ad6b93">;:</text>
+  <text x="560.6 565.4 570.2 651.8 656.6 661.4 666.2 671 675.8 680.6 685.4 690.2 695 699.8 704.6" y="166.76" font-size="8.4" fill="#9f729b">:.::.::.:..;.:.</text>
+  <text x="575 579.8 584.6 603.8 632.6 637.4 642.2 647" y="166.76" font-size="8.4" fill="#c083b1">xxx=+=+=</text>
+  <text x="589.4 594.2 599 608.6 613.4 618.2 623 627.8" y="166.76" font-size="8.4" fill="#f0aed1">#%#+%#+#</text>
+  <text x="565.4 699.8" y="173.8" font-size="8.4" fill="#ad6b93">;:</text>
+  <text x="570.2 575 579.8 651.8 656.6 661.4 666.2 671 675.8 680.6 685.4 690.2 695" y="173.8" font-size="8.4" fill="#9f729b">;:;;...;;:;:;</text>
+  <text x="584.6 589.4 632.6 637.4 642.2 647" y="173.8" font-size="8.4" fill="#c083b1">x+x:==</text>
+  <text x="594.2 599 603.8 608.6 613.4 618.2 623 627.8" y="173.8" font-size="8.4" fill="#f0aed1">x+#+x%%+</text>
+  <text x="579.8 685.4" y="180.84" font-size="8.4" fill="#ad6b93">.;</text>
+  <text x="584.6 589.4 647 651.8 656.6 661.4 666.2 671 675.8 680.6" y="180.84" font-size="8.4" fill="#9f729b">;::::;.::.</text>
+  <text x="594.2 632.6 637.4 642.2" y="180.84" font-size="8.4" fill="#c083b1">=:x+</text>
+  <text x="599 603.8 608.6 613.4 618.2 623 627.8" y="180.84" font-size="8.4" fill="#f0aed1">x#+%+%%</text>
+  <text x="599 666.2" y="187.88" font-size="8.4" fill="#ad6b93">.;</text>
+  <text x="603.8 642.2 647 651.8 656.6 661.4" y="187.88" font-size="8.4" fill="#9f729b">:;....</text>
+  <text x="608.6 618.2 632.6 637.4" y="187.88" font-size="8.4" fill="#c083b1">:==x</text>
+  <text x="613.4 623 627.8" y="187.88" font-size="8.4" fill="#f0aed1">x%%</text>
+  <text x="618.2 647" y="194.92" font-size="8.4" fill="#ad6b93">;:</text>
+  <text x="623 627.8" y="194.92" font-size="8.4" fill="#f0aed1">%+</text>
+  <text x="632.6" y="194.92" font-size="8.4" fill="#c083b1">=</text>
+  <text x="637.4 642.2" y="194.92" font-size="8.4" fill="#9f729b">;.</text>
+  <text x="495.6 499.8 504" y="81" font-size="7.4" fill="#d2e394">/!:</text>
+  <text x="495.6 499.8" y="87.16" font-size="7.4" fill="#d2e394">::</text>
+  <text x="491.4 495.6 499.8" y="93.32" font-size="7.4" fill="#d2e394">/|:</text>
+  <text x="487.2 491.4 495.6 499.8" y="99.48" font-size="7.4" fill="#d2e394">!:/!</text>
+  <text x="483 499.8" y="105.64" font-size="7.4" fill="#ce76a6">.+</text>
+  <text x="487.2 491.4 495.6" y="105.64" font-size="7.4" fill="#fad3a7">###</text>
+  <text x="478.8" y="111.8" font-size="7.4" fill="#ce76a6">=</text>
+  <text x="483 487.2 491.4 495.6 499.8" y="111.8" font-size="7.4" fill="#fad3a7">#:%%#</text>
+  <text x="470.4 504" y="117.96" font-size="7.4" fill="#ce76a6">=+</text>
+  <text x="474.6 478.8 483 487.2 491.4 495.6 499.8" y="117.96" font-size="7.4" fill="#fad3a7">::+::++</text>
+  <text x="466.2 508.2" y="124.12" font-size="7.4" fill="#ce76a6">.:</text>
+  <text x="470.4 474.6 478.8 483 487.2 491.4 495.6 499.8 504" y="124.12" font-size="7.4" fill="#fad3a7">::+#+:::#</text>
+  <text x="457.8 512.4" y="130.28" font-size="7.4" fill="#ce76a6">:.</text>
+  <text x="462 466.2 504 508.2" y="130.28" font-size="7.4" fill="#fad3a7">%++%</text>
+  <text x="470.4 487.2" y="130.28" font-size="7.4" fill="#ffd9ad">o+</text>
+  <text x="474.6 478.8 491.4 495.6" y="130.28" font-size="7.4" fill="#d56584">x;::</text>
+  <text x="483 499.8" y="130.28" font-size="7.4" fill="#f58783">ss</text>
+  <text x="445.2 520.8" y="136.44" font-size="7.4" fill="#ce76a6">++</text>
+  <text x="449.4 453.6 457.8 508.2 512.4" y="136.44" font-size="7.4" fill="#fad3a7">#%::#</text>
+  <text x="462 466.2 478.8 483 491.4 495.6 504" y="136.44" font-size="7.4" fill="#d56584">x;.;x;.</text>
+  <text x="470.4 474.6 487.2 499.8" y="136.44" font-size="7.4" fill="#f58783">&amp;s&amp;s</text>
+  <text x="516.6" y="136.44" font-size="7.4" fill="#e6a58e">%</text>
+  <text x="436.8 529.2" y="142.6" font-size="7.4" fill="#ce76a6">=:</text>
+  <text x="441 445.2 449.4" y="142.6" font-size="7.4" fill="#fad3a7">#+#</text>
+  <text x="453.6 457.8 470.4 478.8 491.4 499.8 504" y="142.6" font-size="7.4" fill="#d56584">;:.:.;.</text>
+  <text x="462 466.2 495.6 508.2" y="142.6" font-size="7.4" fill="#f58783">&amp;%s%</text>
+  <text x="474.6 483 487.2 512.4" y="142.6" font-size="7.4" fill="#ffd9ad">+*oo</text>
+  <text x="516.6 520.8 525" y="142.6" font-size="7.4" fill="#e6a58e">::+</text>
+  <text x="424.2 537.6" y="148.76" font-size="7.4" fill="#ce76a6">:=</text>
+  <text x="428.4 432.6 436.8" y="148.76" font-size="7.4" fill="#fad3a7">:+%</text>
+  <text x="441 445.2 466.2 470.4 474.6 487.2 491.4 495.6 504 508.2 512.4 516.6" y="148.76" font-size="7.4" fill="#d56584">x::;xxx:.;..</text>
+  <text x="449.4 453.6 478.8" y="148.76" font-size="7.4" fill="#f58783">s&amp;s</text>
+  <text x="457.8 462 483 499.8 520.8" y="148.76" font-size="7.4" fill="#ffd9ad">*o+**</text>
+  <text x="525 529.2 533.4" y="148.76" font-size="7.4" fill="#e6a58e">%#%</text>
+  <text x="415.8 541.8" y="154.92" font-size="7.4" fill="#ce76a6">++</text>
+  <text x="420 424.2 428.4" y="154.92" font-size="7.4" fill="#fad3a7">++:</text>
+  <text x="432.6 525" y="154.92" font-size="7.4" fill="#ffaf9a">x;</text>
+  <text x="436.8 457.8 462 495.6" y="154.92" font-size="7.4" fill="#ffd9ad">o*+*</text>
+  <text x="441 445.2 449.4 453.6 466.2 499.8 504 508.2 512.4" y="154.92" font-size="7.4" fill="#f58783">%s%%&amp;&amp;%s%</text>
+  <text x="470.4 474.6 478.8 483 487.2 491.4 516.6 520.8" y="154.92" font-size="7.4" fill="#d56584">;;..xx:.</text>
+  <text x="529.2 533.4 537.6" y="154.92" font-size="7.4" fill="#e6a58e">##%</text>
+  <text x="411.6 546" y="161.08" font-size="7.4" fill="#ce76a6">+:</text>
+  <text x="415.8 420" y="161.08" font-size="7.4" fill="#fad3a7">+%</text>
+  <text x="424.2 428.4 453.6 457.8 491.4 495.6 529.2 533.4" y="161.08" font-size="7.4" fill="#f58783">s%&amp;&amp;&amp;s&amp;s</text>
+  <text x="432.6 436.8 441 445.2 462 466.2 483 487.2 499.8 504 508.2 512.4" y="161.08" font-size="7.4" fill="#d56584">xx:::x.:;;x.</text>
+  <text x="449.4 470.4 474.6 478.8 516.6 520.8 525" y="161.08" font-size="7.4" fill="#ffd9ad">o*+*+++</text>
+  <text x="537.6 541.8" y="161.08" font-size="7.4" fill="#e6a58e">#+</text>
+  <text x="403.2 550.2" y="167.24" font-size="7.4" fill="#ce76a6">:.</text>
+  <text x="407.4 411.6 415.8" y="167.24" font-size="7.4" fill="#fad3a7">##:</text>
+  <text x="420 533.4" y="167.24" font-size="7.4" fill="#ffaf9a">x:</text>
+  <text x="424.2 432.6 445.2 457.8 474.6 491.4 495.6 516.6 529.2" y="167.24" font-size="7.4" fill="#ffd9ad">oo**+*+**</text>
+  <text x="428.4 449.4 453.6 462 466.2 470.4 478.8 487.2 499.8 504 508.2 512.4 520.8 525" y="167.24" font-size="7.4" fill="#d56584">x:::....;.;xxx</text>
+  <text x="436.8 441 483" y="167.24" font-size="7.4" fill="#f58783">s&amp;&amp;</text>
+  <text x="537.6 541.8 546" y="167.24" font-size="7.4" fill="#e6a58e">++%</text>
+  <text x="403.2 550.2" y="173.4" font-size="7.4" fill="#ce76a6">..</text>
+  <text x="407.4 411.6 415.8" y="173.4" font-size="7.4" fill="#fad3a7">#+:</text>
+  <text x="420 533.4 537.6" y="173.4" font-size="7.4" fill="#ffaf9a">:x:</text>
+  <text x="424.2 428.4 449.4 462" y="173.4" font-size="7.4" fill="#f58783">s&amp;&amp;%</text>
+  <text x="432.6 453.6 474.6 483 499.8 504 508.2 512.4" y="173.4" font-size="7.4" fill="#ffd9ad">++*o+*o*</text>
+  <text x="436.8 441 445.2 457.8 466.2 470.4 478.8 487.2 491.4 495.6 516.6 520.8 525 529.2" y="173.4" font-size="7.4" fill="#d56584">:.:;x;x;:xx;:.</text>
+  <text x="541.8 546" y="173.4" font-size="7.4" fill="#e6a58e">:%</text>
+  <text x="403.2 550.2" y="179.56" font-size="7.4" fill="#ce76a6">+.</text>
+  <text x="407.4 411.6" y="179.56" font-size="7.4" fill="#fad3a7">%%</text>
+  <text x="415.8 441 445.2 487.2 491.4 512.4 516.6 525 529.2 533.4" y="179.56" font-size="7.4" fill="#f58783">&amp;ss&amp;&amp;s%s&amp;s</text>
+  <text x="420 424.2 457.8 462 474.6 504 520.8 537.6" y="179.56" font-size="7.4" fill="#ffd9ad">+++o*oo*</text>
+  <text x="428.4 432.6 436.8 449.4 453.6 466.2 470.4 478.8 483 495.6 499.8 508.2" y="179.56" font-size="7.4" fill="#d56584">.x.;x:;.xxx:</text>
+  <text x="541.8 546" y="179.56" font-size="7.4" fill="#e6a58e">#:</text>
+  <text x="403.2 550.2" y="185.72" font-size="7.4" fill="#ce76a6">+=</text>
+  <text x="407.4 411.6 415.8" y="185.72" font-size="7.4" fill="#fad3a7">%%#</text>
+  <text x="420 453.6 478.8 491.4" y="185.72" font-size="7.4" fill="#ffd9ad">**o+</text>
+  <text x="424.2 428.4 432.6 445.2 449.4 462 466.2 470.4 483 487.2 504 508.2 512.4 516.6 520.8 525" y="185.72" font-size="7.4" fill="#d56584">x..xx:;x;.x:::;;</text>
+  <text x="436.8 441 457.8 474.6 495.6 499.8" y="185.72" font-size="7.4" fill="#f58783">%&amp;s&amp;&amp;%</text>
+  <text x="529.2 533.4" y="185.72" font-size="7.4" fill="#ffaf9a">xx</text>
+  <text x="537.6 541.8 546" y="185.72" font-size="7.4" fill="#e6a58e">:%+</text>
+  <text x="411.6 541.8" y="191.88" font-size="7.4" fill="#ce76a6">:+</text>
+  <text x="415.8 420" y="191.88" font-size="7.4" fill="#fad3a7">+#</text>
+  <text x="424.2 428.4" y="191.88" font-size="7.4" fill="#ffaf9a">;.</text>
+  <text x="432.6 436.8 453.6 474.6 499.8" y="191.88" font-size="7.4" fill="#f58783">s%s&amp;&amp;</text>
+  <text x="441 445.2 449.4 462 466.2 470.4 483 487.2 491.4 495.6 516.6 520.8" y="191.88" font-size="7.4" fill="#d56584">:;x...;:....</text>
+  <text x="457.8 478.8 504 508.2 512.4 525" y="191.88" font-size="7.4" fill="#ffd9ad">*+ooo*</text>
+  <text x="529.2 533.4 537.6" y="191.88" font-size="7.4" fill="#e6a58e">:%#</text>
+  <text x="420 529.2" y="198.04" font-size="7.4" fill="#ce76a6">:+</text>
+  <text x="424.2 428.4 432.6" y="198.04" font-size="7.4" fill="#fad3a7">:%:</text>
+  <text x="436.8 453.6 457.8 462 483 487.2 512.4" y="198.04" font-size="7.4" fill="#f58783">%%&amp;&amp;&amp;ss</text>
+  <text x="441 445.2 449.4 466.2 470.4 474.6 491.4 495.6 499.8 504" y="198.04" font-size="7.4" fill="#d56584">:.::x;..x;</text>
+  <text x="478.8 508.2" y="198.04" font-size="7.4" fill="#ffd9ad">*+</text>
+  <text x="516.6 520.8 525" y="198.04" font-size="7.4" fill="#e6a58e">+#%</text>
+  <text x="441 508.2" y="204.2" font-size="7.4" fill="#ce76a6">+=</text>
+  <text x="445.2 449.4 453.6 495.6 499.8 504" y="204.2" font-size="7.4" fill="#fad3a7">+:#%:%</text>
+  <text x="457.8 462 487.2" y="204.2" font-size="7.4" fill="#f58783">s&amp;%</text>
+  <text x="466.2 470.4 474.6 478.8" y="204.2" font-size="7.4" fill="#d56584">;x:;</text>
+  <text x="483 491.4" y="204.2" font-size="7.4" fill="#ffd9ad">+o</text>
+  <text x="457.8 491.4" y="210.36" font-size="7.4" fill="#ce76a6">+=</text>
+  <text x="462 466.2 470.4 478.8 483 487.2" y="210.36" font-size="7.4" fill="#fad3a7">%+::+#</text>
+  <text x="474.6" y="210.36" font-size="7.4" fill="#d56584">x</text>
+  </g>
+</svg>
