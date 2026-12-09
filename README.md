@@ -21,6 +21,6 @@ I work with data, design systems, and experiment with machine learning and langu
 
 [![Total contributions, commits, opened pull requests, current streak, and a 12-week calendar](assets/github-stats.svg)](https://github.com/Olzhiro4ka#contribution-activity)
 
-The yearly counts include public and private activity. The streak follows GitHub’s contribution calendar. Both panels refresh daily.
+The yearly counts include public and private activity. The streak follows GitHub’s contribution calendar. Both panels refresh hourly.
 
 [![Stars earned across original public repositories](assets/inzhir-footer.svg)](https://github.com/Olzhiro4ka?tab=repositories)
