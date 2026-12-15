@@ -133,7 +133,7 @@ def bars(counts):
         height = round(13 * log1p(value) / log1p(maximum)) if value else 0
         parts.append(label(x, 214, name, 14, anchor="middle"))
         for j in range(height):
-            color = ("low", "mid", "high", "red")[j * 4 // height]
+            color = ("low", "mid", "high", "accent")[j * 4 // height]
             block = f'<rect x="{x - 24}" y="{181 - j * 8}" width="48" height="7" rx="1" fill="var(--{color})"/>'
             parts.append(reveal(block, 0.08 * i + 0.045 * j))
         parts.append(
@@ -146,8 +146,8 @@ def bars(counts):
 
 
 def waffle(shares):
-    colors = ["#ed3036", "#ff6554", "#ffa681", "#ffe4c6", "#ac4751", "#71202d"]
-    parts = [panel(451, 0, 389, 237), heading(472, 33, "languages")]
+    colors = ["#8751e8", "#ba89ff", "#efaff6", "#a5c8ff", "#6457b8", "#4c2b71"]
+    parts = [panel(451, 0, 389, 237), heading(472, 33, "repository languages")]
     if not shares:
         return "".join(parts) + label(472, 130, "No language data", color="sub")
     cumulative = 0
@@ -214,7 +214,7 @@ def calendar(levels, today, total):
     parts += [
         label(55, 418, "Public + private · 365 days", 12, "sub"),
         label(634, 418, "Outline = longest streak", 12, "sub", "end"),
-        label(657, 284, f"{total:,}", 21, "red", bold=True),
+        label(657, 284, f"{total:,}", 21, "accent", bold=True),
         label(657, 301, "contributions", 13, "sub"),
     ]
     for i, (name, (count, end)) in enumerate([("current", current), ("longest", best)]):
@@ -237,7 +237,7 @@ def footer(repos, total):
     names = "   ".join(f"{r['name'][:16]} ★{r['stargazerCount']}" for r in top)
     parts = [
         panel(0, 0, 840, 116),
-        label(23, 33, "$", 17, "red", bold=True),
+        label(23, 33, "$", 17, "accent", bold=True),
         label(43, 33, "git push origin main", 17, bold=True),
         label(817, 33, names, 13, "sub", "end"),
         label(23, 61, f"Writing objects: 100% ({total:,}/{total:,}), done.", 14, "sub"),
@@ -245,7 +245,7 @@ def footer(repos, total):
     for i in range(56):
         block = f'<rect x="{24 + 11 * i}" y="80" width="9" height="10" rx="2" fill="var(--high)"/>'
         parts.append(reveal(block, i * 0.02))
-    parts.append(reveal(label(817, 90, "Everything up-to-date", 12, "red", "end"), 1.2))
+    parts.append(reveal(label(817, 90, "Everything up-to-date", 12, "accent", "end"), 1.2))
     return svg("git push origin main · Most starred original repositories: " + names, 116, "".join(parts))
 
 

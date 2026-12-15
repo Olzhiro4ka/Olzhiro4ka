@@ -2,7 +2,7 @@
 
 <img src="assets/about.svg" width="100%" alt="Project log for AskTerm, llm.asm, MacPulse, Ilfa, DoorSound and Sugrob">
 
-<img src="assets/stack.svg" width="100%" alt="Python, PyTorch, NumPy, pandas, scikit-learn, Matplotlib, PostgreSQL, FastAPI, C, Swift, TypeScript, React, SQLite, Bash, Docker and Git">
+<img src="assets/stack.svg" width="100%" alt="Python, PyTorch, NumPy, pandas, scikit-learn, Matplotlib, PostgreSQL, FastAPI, SciPy, Hugging Face Transformers, TypeScript, React, SQLite, Bash, Docker and Git">
 
 <a href="https://github.com/Olzhiro4ka#contribution-activity"><img src="assets/github-stats.svg" width="100%" alt="GitHub stats · Public and private activity over 365 days, current and longest streaks, stars and languages across original public repositories. Updated hourly."></a>
 

@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="272" height="64" viewBox="0 0 272 64">
 <title>Repositories</title>
 <style>
-  svg { --bg:#100e12; --edge:#302229; --fg:#f6f1f2; --sub:#bcaeb4; --red:#ff4949;
-        --off:#24171c; --low:#72151e; --mid:#b52026; --high:#ee3232; --peak:#ff7a66 }
+  svg { --bg:#110f1b; --edge:#302743; --fg:#f6f3ff; --sub:#bbb2d0; --accent:#bd98ff;
+        --off:#251d37; --low:#51348a; --mid:#7950d2; --high:#9f70fa; --peak:#e3b8ff }
   @media (prefers-color-scheme:light) {
-    svg { --bg:#fffbf6; --edge:#ebdcd4; --fg:#281a1c; --sub:#685657; --red:#c21625;
-          --off:#f4e7e1; --low:#ffa597; --mid:#fa6054; --high:#d9262e; --peak:#860f20 }
+    svg { --bg:#fbf9ff; --edge:#e5daf7; --fg:#211732; --sub:#605472; --accent:#6832bf;
+          --off:#eee8f9; --low:#c4abf5; --mid:#a077ef; --high:#7841d1; --peak:#43178b }
   }
   text { font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace }
   @media (prefers-reduced-motion:no-preference) {
@@ -13,5 +13,5 @@
     .enter { animation:appear .32s ease-out backwards; animation-delay:var(--delay) }
   }
 </style>
-<rect x="0.5" y="0.5" width="271" height="63" rx="10" fill="var(--bg)" stroke="var(--edge)"/><path fill="var(--red)" fill-rule="evenodd" transform="translate(59.400000000000006 19)" d="M5 2H20V18H6Q3 18 3 21V5Q3 2 5 2M5 5V16H18V4H6Q5 4 5 5M3 21Q3 23 6 23H9V21H6M11 20V24L13 22L15 24V20M17 21H20V23H17"/><text x="95.4" y="36" font-size="16" fill="var(--fg)" text-anchor="start" font-weight="bold">Repositories</text><path stroke="var(--high)" stroke-dasharray="4 3" stroke-width="2" d="M95.4 42h115.19999999999999"/>
+<rect x="0.5" y="0.5" width="271" height="63" rx="10" fill="var(--bg)" stroke="var(--edge)"/><path fill="var(--accent)" fill-rule="evenodd" transform="translate(59.400000000000006 19)" d="M5 2H20V18H6Q3 18 3 21V5Q3 2 5 2M5 5V16H18V4H6Q5 4 5 5M3 21Q3 23 6 23H9V21H6M11 20V24L13 22L15 24V20M17 21H20V23H17"/><text x="95.4" y="36" font-size="16" fill="var(--fg)" text-anchor="start" font-weight="bold">Repositories</text><path stroke="var(--high)" stroke-dasharray="4 3" stroke-width="2" d="M95.4 42h115.19999999999999"/>
 </svg>
