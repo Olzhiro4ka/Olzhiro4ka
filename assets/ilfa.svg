@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="173" viewBox="0 0 414 173">
+<title>Ilfa · Clinic staff import XLS files, explore patient data and track the delivery of appointment invitations.</title>
+<style>
+  svg { --bg:#100e12; --edge:#302229; --fg:#f6f1f2; --sub:#bcaeb4; --red:#ff4949;
+        --off:#24171c; --low:#72151e; --mid:#b52026; --high:#ee3232; --peak:#ff7a66 }
+  @media (prefers-color-scheme:light) {
+    svg { --bg:#fffbf6; --edge:#ebdcd4; --fg:#281a1c; --sub:#685657; --red:#c21625;
+          --off:#f4e7e1; --low:#ffa597; --mid:#fa6054; --high:#d9262e; --peak:#860f20 }
+  }
+  text { font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace }
+  @media (prefers-reduced-motion:no-preference) {
+    @keyframes appear { from {opacity:0} to {opacity:1} }
+    .enter { animation:appear .32s ease-out backwards; animation-delay:var(--delay) }
+  }
+</style>
+<rect x="0.5" y="0.5" width="413" height="172" rx="10" fill="var(--bg)" stroke="var(--edge)"/><path stroke="var(--sub)" stroke-width="1.6" fill="none" d="M22 36V23Q22 21 24 21H35V34H24Q22 34 22 36Q22 38 24 38H26M33 38H36M28 36V41L30 39L32 41V36"/><text x="47" y="36" font-size="19" fill="var(--red)" text-anchor="start" font-weight="bold">Ilfa</text><text x="108" y="35" font-size="12" fill="var(--sub)" text-anchor="start">Public</text><g class="enter" style="--delay:0.00s"><rect x="350" y="25" width="8" height="8" rx="1" fill="var(--low)"/></g><g class="enter" style="--delay:0.15s"><rect x="361" y="25" width="8" height="8" rx="1" fill="var(--mid)"/></g><g class="enter" style="--delay:0.30s"><rect x="372" y="25" width="8" height="8" rx="1" fill="var(--high)"/></g><g class="enter" style="--delay:0.45s"><rect x="383" y="25" width="8" height="8" rx="1" fill="var(--red)"/></g><text x="22" y="70" font-size="13.7" fill="var(--fg)" text-anchor="start">Clinic staff import XLS files, explore</text><text x="22" y="91" font-size="13.7" fill="var(--fg)" text-anchor="start">patient data and track the delivery of</text><text x="22" y="112" font-size="13.7" fill="var(--fg)" text-anchor="start">appointment invitations.</text><circle cx="27" cy="145" r="5" fill="var(--high)"/><text x="40" y="150" font-size="14" fill="var(--fg)" text-anchor="start" font-weight="bold">Python</text><text x="125" y="150" xml:space="preserve" font-size="13" fill="var(--sub)" text-anchor="start">Analytics    XLS    React</text>
+</svg>

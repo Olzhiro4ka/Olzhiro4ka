@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="46" viewBox="0 0 840 46">
+<title>Selected public projects</title>
+<style>
+  svg { --bg:#100e12; --edge:#302229; --fg:#f6f1f2; --sub:#bcaeb4; --red:#ff4949;
+        --off:#24171c; --low:#72151e; --mid:#b52026; --high:#ee3232; --peak:#ff7a66 }
+  @media (prefers-color-scheme:light) {
+    svg { --bg:#fffbf6; --edge:#ebdcd4; --fg:#281a1c; --sub:#685657; --red:#c21625;
+          --off:#f4e7e1; --low:#ffa597; --mid:#fa6054; --high:#d9262e; --peak:#860f20 }
+  }
+  text { font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace }
+  @media (prefers-reduced-motion:no-preference) {
+    @keyframes appear { from {opacity:0} to {opacity:1} }
+    .enter { animation:appear .32s ease-out backwards; animation-delay:var(--delay) }
+  }
+</style>
+<rect x="21" y="20" width="10" height="10" rx="2" fill="var(--high)"/><text x="40" y="31" font-size="18" fill="var(--fg)" text-anchor="start" font-weight="bold">projects</text><text x="135" y="31" font-size="14" fill="var(--sub)" text-anchor="start">gh repo list Olzhiro4ka</text>
+</svg>

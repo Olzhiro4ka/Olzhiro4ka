@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="64" viewBox="0 0 272 64">
+<title>Pull requests</title>
+<style>
+  svg { --bg:#100e12; --edge:#302229; --fg:#f6f1f2; --sub:#bcaeb4; --red:#ff4949;
+        --off:#24171c; --low:#72151e; --mid:#b52026; --high:#ee3232; --peak:#ff7a66 }
+  @media (prefers-color-scheme:light) {
+    svg { --bg:#fffbf6; --edge:#ebdcd4; --fg:#281a1c; --sub:#685657; --red:#c21625;
+          --off:#f4e7e1; --low:#ffa597; --mid:#fa6054; --high:#d9262e; --peak:#860f20 }
+  }
+  text { font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace }
+  @media (prefers-reduced-motion:no-preference) {
+    @keyframes appear { from {opacity:0} to {opacity:1} }
+    .enter { animation:appear .32s ease-out backwards; animation-delay:var(--delay) }
+  }
+</style>
+<rect x="0.5" y="0.5" width="271" height="63" rx="10" fill="var(--bg)" stroke="var(--edge)"/><path fill="#a477ed" fill-rule="evenodd" transform="translate(54.599999999999994 19)" d="M7 2a4 4 0 1 0 .1 8A4 4 0 0 0 7 2M6 9h2v7H6zM7 15a4 4 0 1 0 .1 8A4 4 0 0 0 7 15M18 15a4 4 0 1 0 .1 8A4 4 0 0 0 18 15M12 6l5-5v4q2 0 2 3v8h-2V8Q17 7 16 7v3z"/><text x="90.6" y="36" font-size="16" fill="var(--fg)" text-anchor="start" font-weight="bold">Pull requests</text><path stroke="var(--high)" stroke-dasharray="4 3" stroke-width="2" d="M90.6 42h124.8"/>
+</svg>

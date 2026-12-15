@@ -1,26 +1,17 @@
-<img src="assets/inzhir-cover.svg" alt="Inzhir, beside a whole fig and a sliced fig drawn with ASCII characters" width="100%">
+<img src="assets/inzhir-cover.svg" width="100%" alt="INZHIR · Yaroslav Zhiroff · Machine learning, data analytics and local LLMs">
 
-# Yaroslav Zhiroff
+<img src="assets/about.svg" width="100%" alt="Project log for AskTerm, llm.asm, MacPulse, Ilfa, DoorSound and Sugrob">
 
-I work with data, design systems, and experiment with machine learning and language models.
+<img src="assets/stack.svg" width="100%" alt="Python, PyTorch, NumPy, pandas, scikit-learn, Matplotlib, PostgreSQL, FastAPI, C, Swift, TypeScript, React, SQLite, Bash, Docker and Git">
 
-## Focus
+<a href="https://github.com/Olzhiro4ka#contribution-activity"><img src="assets/github-stats.svg" width="100%" alt="GitHub stats · Public and private activity over 365 days, current and longest streaks, stars and languages across original public repositories. Updated hourly."></a>
 
-- **Analytics** — working with messy data, choosing metrics, and finding out why a number changed.
-- **Systems architecture** — mapping how data gets from one part of a system to another and figuring out how to recover when something fails.
-- **Machine learning** — trying a simple baseline, comparing models, and looking at where they get things wrong.
-- **LLMs** — trying models in existing workflows and checking how they respond to examples people actually run into.
+<img src="assets/projects.svg" width="100%" alt="Selected projects">
 
-## Selected work
+<a href="https://github.com/Olzhiro4ka/homebrew-askterm"><img src="assets/askterm.svg" width="49%" alt="AskTerm · Local Git and shell assistant with Qwen3 on Apple Silicon"></a> <a href="https://github.com/Olzhiro4ka/llm.asm/tree/arm64/macos-parallel"><img src="assets/llm-asm.svg" width="49%" alt="llm.asm · My fork with parallel Q8 inference on ARM64 macOS"></a>
 
-- **[Ilfa](https://github.com/Olzhiro4ka/Ilfa)** is a Python web dashboard for a clinic. Staff can import patient spreadsheets, review invitations, and check delivery status.
-- **[DoorSound](https://github.com/Olzhiro4ka/DoorSound)** is a Swift menu bar app that uses MacBook lid movement to trigger sounds.
-- **[Sugrob](https://github.com/Olzhiro4ka/sugrob-macos)** is a Swift macOS app that simulates snowfall across the desktop. Snow settles on the Dock and open windows as the desktop changes.
+<a href="https://github.com/Olzhiro4ka/Ilfa"><img src="assets/ilfa.svg" width="49%" alt="Ilfa · Clinic dashboard for spreadsheet imports and patient analytics"></a> <a href="https://github.com/Olzhiro4ka/macpulse"><img src="assets/macpulse.svg" width="49%" alt="MacPulse · CPU and memory monitoring for Apple Silicon"></a>
 
-## Contributions
+<a href="https://github.com/Olzhiro4ka"><img src="assets/github.svg" width="32.5%" alt="GitHub"></a> <a href="https://github.com/Olzhiro4ka?tab=repositories"><img src="assets/repos.svg" width="32.5%" alt="Repositories"></a> <a href="https://github.com/search?q=author%3AOlzhiro4ka&amp;type=pullrequests"><img src="assets/pulls.svg" width="32.5%" alt="Pull requests"></a>
 
-[![Total contributions, commits, opened pull requests, current streak, and a 12-week calendar](assets/github-stats.svg)](https://github.com/Olzhiro4ka#contribution-activity)
-
-The yearly counts include public and private activity. The streak follows GitHub’s contribution calendar. Both panels refresh hourly.
-
-[![Stars earned across original public repositories](assets/inzhir-footer.svg)](https://github.com/Olzhiro4ka?tab=repositories)
+<a href="https://github.com/Olzhiro4ka?tab=repositories"><img src="assets/inzhir-footer.svg" width="100%" alt="Most starred original public repositories"></a>
