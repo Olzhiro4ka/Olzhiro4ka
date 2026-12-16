@@ -24,7 +24,35 @@
     @keyframes blink { 50% {opacity:0} }
     .cursor { animation:blink .8s step-end 4 }
   }
+
+  .spark { opacity:0 }
+  @media (prefers-reduced-motion:no-preference) {
+    @keyframes pulse {
+      0%, 19%, 100% { fill:var(--accent); transform:scale(1) }
+      8% { fill:var(--peak); transform:scale(1.25); filter:drop-shadow(0 0 3px var(--accent)) }
+      26% { filter:none }
+    }
+    @keyframes travel {
+      0% { transform:translate(27px,-4px); opacity:var(--in) }
+      8% { transform:translate(27px,14px); opacity:var(--in) }
+      12% { transform:translate(var(--edge),21px); opacity:var(--out) }
+      20% { transform:translate(var(--bend),32px) }
+      26% { transform:translate(var(--edge),42px) }
+      29% { transform:translate(27px,48px); opacity:var(--out) }
+      30%, 100% { opacity:0 }
+    }
+    .node text {
+      transform-box:fill-box; transform-origin:center;
+      animation:pulse 5s ease-in-out var(--phase) infinite;
+    }
+    .spark {
+      --edge:26px; --bend:26px; --in:1;
+      fill:var(--peak); filter:drop-shadow(0 0 2px var(--accent));
+      animation:travel 5s linear var(--phase) infinite;
+    }
+    .fork { --edge:31px; --bend:36px; --in:0 }
+  }
 </style>
-<text x="21" y="22" font-size="21" fill="var(--accent)" text-anchor="start" font-weight="bold">*</text><text x="22" y="31" font-size="13" fill="var(--line)" text-anchor="start">|\</text><text x="22" y="42" font-size="13" fill="var(--line)" text-anchor="start">|/</text><g style="--start:0.36s;--time:0.70s;--steps:75"><g class="print"><text x="60" y="21" font-size="16" fill="var(--fg)" text-anchor="start" font-weight="bold">llm.asm</text><text x="158" y="21" font-size="15" fill="var(--accent)" text-anchor="start" font-weight="bold">#416</text><text x="225" y="21" font-size="15" fill="var(--fg)" text-anchor="start">Enable Q4 and prefill builds on Apple Silicon</text><text x="765" y="21" font-size="14" fill="var(--sub)" text-anchor="end">Dec 16</text><text x="819" y="21" font-size="15" fill="var(--accent)" text-anchor="end" font-weight="bold">-&gt;</text></g></g>
+<g style="--phase:-2.5s;--out:1" aria-hidden="true"><g class="node"><text x="21" y="22" font-size="21" fill="var(--accent)" text-anchor="start" font-weight="bold">*</text></g><text x="22" y="31" font-size="13" fill="var(--line)" text-anchor="start">|\</text><text x="22" y="42" font-size="13" fill="var(--line)" text-anchor="start">|/</text><circle class="spark fork" r="1.8"/><circle class="spark" r="1.8"/></g><g style="--start:0.36s;--time:0.70s;--steps:75"><g class="print"><text x="60" y="21" font-size="16" fill="var(--fg)" text-anchor="start" font-weight="bold">llm.asm</text><text x="158" y="21" font-size="15" fill="var(--accent)" text-anchor="start" font-weight="bold">#416</text><text x="225" y="21" font-size="15" fill="var(--fg)" text-anchor="start">Enable Q4 and prefill builds on Apple Silicon</text><text x="765" y="21" font-size="14" fill="var(--sub)" text-anchor="end">Dec 16</text><text x="819" y="21" font-size="15" fill="var(--accent)" text-anchor="end" font-weight="bold">-&gt;</text></g></g>
 
 </svg>

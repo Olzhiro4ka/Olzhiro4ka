@@ -141,6 +141,49 @@ def merged_prs(login):
     return sorted(picks, reverse=True)
 
 
+PR_GRAPH_STYLE = """
+  .spark { opacity:0 }
+  @media (prefers-reduced-motion:no-preference) {
+    @keyframes pulse {
+      0%, 19%, 100% { fill:var(--accent); transform:scale(1) }
+      8% { fill:var(--peak); transform:scale(1.25); filter:drop-shadow(0 0 3px var(--accent)) }
+      26% { filter:none }
+    }
+    @keyframes travel {
+      0% { transform:translate(27px,-4px); opacity:var(--in) }
+      8% { transform:translate(27px,14px); opacity:var(--in) }
+      12% { transform:translate(var(--edge),21px); opacity:var(--out) }
+      20% { transform:translate(var(--bend),32px) }
+      26% { transform:translate(var(--edge),42px) }
+      29% { transform:translate(27px,48px); opacity:var(--out) }
+      30%, 100% { opacity:0 }
+    }
+    .node text {
+      transform-box:fill-box; transform-origin:center;
+      animation:pulse 5s ease-in-out var(--phase) infinite;
+    }
+    .spark {
+      --edge:26px; --bend:26px; --in:1;
+      fill:var(--peak); filter:drop-shadow(0 0 2px var(--accent));
+      animation:travel 5s linear var(--phase) infinite;
+    }
+    .fork { --edge:31px; --bend:36px; --in:0 }
+  }
+"""
+
+
+def pr_graph(index, last):
+    # Each linked row is a separate image. Stagger the same five-second loop by one row.
+    phase = 5 * (index / PR_COUNT - 1)
+    star = label(21, 22, "*", 21, "accent", bold=True)
+    graph = f'<g style="--phase:{phase}s;--out:{int(not last)}" aria-hidden="true">'
+    graph += f'<g class="node">{star}</g>'
+    if not last:
+        graph += label(22, 31, "|\\", 13, "line") + label(22, 42, "|/", 13, "line")
+        graph += '<circle class="spark fork" r="1.8"/>'
+    return graph + '<circle class="spark" r="1.8"/></g>'
+
+
 def pr_row(index, merged, repo, number, title):
     project = PR_PROJECTS[repo]
     summary = PR_SUMMARIES.get((project, number), " ".join(title.split()).removeprefix("arm64: "))
@@ -153,9 +196,7 @@ def pr_row(index, merged, repo, number, title):
             break
     date_label = datetime.fromisoformat(merged).strftime("%b %d")
     last = index == PR_COUNT - 1
-    graph = label(21, 22, "*", 21, "accent", bold=True)
-    if not last:
-        graph += label(22, 31, "|\\", 13, "line") + label(22, 42, "|/", 13, "line")
+    graph = pr_graph(index, last)
     text = (
         label(60, 21, project, 16, bold=True)
         + label(158, 21, f"#{number}", 15, "accent", bold=True)
@@ -164,7 +205,8 @@ def pr_row(index, merged, repo, number, title):
         + label(819, 21, "->", 15, "accent", "end", True)
     )
     caption = f"{project} #{number} · {summary} · merged {date_label}"
-    return svg(caption, 47 if last else 44, graph + reveal(text, 0.18 * index, 0.7, 75)), caption
+    content = graph + reveal(text, 0.18 * index, 0.7, 75)
+    return svg(caption, 47 if last else 44, content, style=PR_GRAPH_STYLE), caption
 
 
 def update_pr_log(login):
