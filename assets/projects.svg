@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="46" viewBox="0 0 840 46">
 <title>Selected public projects</title>
 <style>
-  svg { --bg:#111b2d; --edge:#425975; --fg:#f8fbff; --sub:#c5d5ec; --accent:#a4e7ff;
-        --off:#26374f; --low:#295f9e; --mid:#337fd1; --high:#59b5f9; --peak:#a4e7ff; --stars:#ffd47c }
+  svg { --bg:#100b0e; --edge:#302026; --fg:#fff6f5; --sub:#c4afb1; --accent:#ff5953;
+        --off:#29151a; --low:#791522; --mid:#bd1d29; --high:#f42e33; --peak:#ff8974 }
   @media (prefers-color-scheme:light) {
-    svg { --bg:#f7faff; --edge:#bfcee0; --fg:#111b2d; --sub:#425975; --accent:#195d9f;
-          --off:#e2ebf5; --low:#a4d8ff; --mid:#59b5f9; --high:#2874bf; --peak:#164883; --stars:#8b5305 }
+    svg { --bg:#fffaf6; --edge:#e8d7d4; --fg:#29181b; --sub:#695456; --accent:#b81525;
+          --off:#f4e4e0; --low:#ffaaa1; --mid:#ff6357; --high:#d9232b; --peak:#8b0d20 }
   }
   text { font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace }
   @media (prefers-reduced-motion:no-preference) {

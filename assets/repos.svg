@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="272" height="64" viewBox="0 0 272 64">
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="64" viewBox="0 0 201 64">
 <title>Repositories</title>
 <style>
-  svg { --bg:#111b2d; --edge:#425975; --fg:#f8fbff; --sub:#c5d5ec; --accent:#a4e7ff;
-        --off:#26374f; --low:#295f9e; --mid:#337fd1; --high:#59b5f9; --peak:#a4e7ff; --stars:#ffd47c }
+  svg { --bg:#100b0e; --edge:#302026; --fg:#fff6f5; --sub:#c4afb1; --accent:#ff5953;
+        --off:#29151a; --low:#791522; --mid:#bd1d29; --high:#f42e33; --peak:#ff8974 }
   @media (prefers-color-scheme:light) {
-    svg { --bg:#f7faff; --edge:#bfcee0; --fg:#111b2d; --sub:#425975; --accent:#195d9f;
-          --off:#e2ebf5; --low:#a4d8ff; --mid:#59b5f9; --high:#2874bf; --peak:#164883; --stars:#8b5305 }
+    svg { --bg:#fffaf6; --edge:#e8d7d4; --fg:#29181b; --sub:#695456; --accent:#b81525;
+          --off:#f4e4e0; --low:#ffaaa1; --mid:#ff6357; --high:#d9232b; --peak:#8b0d20 }
   }
   text { font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace }
   @media (prefers-reduced-motion:no-preference) {
@@ -13,5 +13,5 @@
     .enter { animation:appear .32s ease-out backwards; animation-delay:var(--delay) }
   }
 </style>
-<rect x="0.5" y="0.5" width="271" height="63" rx="10" fill="var(--bg)" stroke="var(--edge)"/><path fill="var(--accent)" fill-rule="evenodd" transform="translate(59.400000000000006 19)" d="M5 2H20V18H6Q3 18 3 21V5Q3 2 5 2M5 5V16H18V4H6Q5 4 5 5M3 21Q3 23 6 23H9V21H6M11 20V24L13 22L15 24V20M17 21H20V23H17"/><text x="95.4" y="36" font-size="16" fill="var(--fg)" text-anchor="start" font-weight="bold">Repositories</text><path stroke="var(--high)" stroke-dasharray="4 3" stroke-width="2" d="M95.4 42h115.19999999999999"/>
+<rect x="0.5" y="0.5" width="200" height="63" rx="10" fill="var(--bg)" stroke="var(--edge)"/><path fill="var(--accent)" fill-rule="evenodd" transform="translate(35 20)" d="M5 2H20V18H6Q3 18 3 21V5Q3 2 5 2M5 5V16H18V4H6Q5 4 5 5M3 21Q3 23 6 23H9V21H6M11 20V24L13 22L15 24V20M17 21H20V23H17"/><text x="65" y="37" font-size="14" fill="var(--fg)" text-anchor="start" font-weight="bold">Repositories</text><g class="enter" style="--delay:0.10s"><path d="M65 43H166" stroke="var(--high)" stroke-width="2" stroke-dasharray="4 3"/></g>
 </svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="64" viewBox="0 0 201 64">
+<title>AskTerm · v0.1.2</title>
+<style>
+  svg { --bg:#100b0e; --edge:#302026; --fg:#fff6f5; --sub:#c4afb1; --accent:#ff5953;
+        --off:#29151a; --low:#791522; --mid:#bd1d29; --high:#f42e33; --peak:#ff8974 }
+  @media (prefers-color-scheme:light) {
+    svg { --bg:#fffaf6; --edge:#e8d7d4; --fg:#29181b; --sub:#695456; --accent:#b81525;
+          --off:#f4e4e0; --low:#ffaaa1; --mid:#ff6357; --high:#d9232b; --peak:#8b0d20 }
+  }
+  text { font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace }
+  @media (prefers-reduced-motion:no-preference) {
+    @keyframes appear { from {opacity:0} to {opacity:1} }
+    .enter { animation:appear .32s ease-out backwards; animation-delay:var(--delay) }
+  }
+</style>
+<rect x="0.5" y="0.5" width="200" height="63" rx="10" fill="var(--bg)" stroke="var(--edge)"/><g transform="translate(27 20)" fill="none" stroke="var(--accent)" stroke-width="2"><path d="M2 3h10l10 10-9 9L2 11Z" stroke-linejoin="round"/><circle cx="7.5" cy="8" r="1.5"/></g><text x="57" y="37" font-size="14" fill="var(--fg)" text-anchor="start" font-weight="bold">AskTerm v0.1.2</text><g class="enter" style="--delay:0.30s"><path d="M57 43H174" stroke="var(--high)" stroke-width="2" stroke-dasharray="4 3"/></g>
+</svg>

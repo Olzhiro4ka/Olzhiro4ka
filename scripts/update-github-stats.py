@@ -82,6 +82,7 @@ def original_repositories(token):
             pageInfo { hasNextPage endCursor }
             nodes {
               name stargazerCount
+              latestRelease { tagName isDraft isPrerelease }
               languages(first: 20, orderBy: {field: SIZE, direction: DESC}) {
                 totalSize
                 edges { size node { name } }
@@ -146,9 +147,9 @@ def bars(counts):
 
 
 LANGUAGE_STYLE = """
-  svg { --lang0:#337fd1; --lang1:#59b5f9; --lang2:#a4e7ff; --lang3:#ffd47c; --lang4:#c083b1; --lang5:#658091 }
+  svg { --lang0:#ec2833; --lang1:#ff6656; --lang2:#ffac94; --lang3:#ffe6dd; --lang4:#ce5870; --lang5:#966471 }
   @media (prefers-color-scheme:light) {
-    svg { --lang0:#295f9e; --lang1:#2784c9; --lang2:#278f9c; --lang3:#aa6c00; --lang4:#994b83; --lang5:#425975 }
+    svg { --lang0:#bf1327; --lang1:#eb4332; --lang2:#bc603d; --lang3:#813046; --lang4:#c64376; --lang5:#684951 }
   }
 """
 
@@ -236,6 +237,27 @@ def calendar(levels, today, total):
     return "".join(parts)
 
 
+def askterm_release(repos):
+    release = next((r["latestRelease"] for r in repos if r["name"] == "homebrew-askterm"), None)
+    tag = "releases"
+    if release and not release["isDraft"] and not release["isPrerelease"]:
+        tag = release["tagName"]
+    caption = f"AskTerm {tag}" if len(tag) <= 9 else "AskTerm releases"
+    x = round((201 - 30 - len(caption) * 8.4) / 2)
+    icon = (
+        f'<g transform="translate({x} 20)" fill="none" stroke="var(--accent)" stroke-width="2">'
+        '<path d="M2 3h10l10 10-9 9L2 11Z" stroke-linejoin="round"/>'
+        '<circle cx="7.5" cy="8" r="1.5"/></g>'
+    )
+    underline = (
+        f'<path d="M{x + 30} 43H{201 - x}" stroke="var(--high)" stroke-width="2" stroke-dasharray="4 3"/>'
+    )
+    content = (
+        panel(0, 0, 201, 64) + icon + label(x + 30, 37, caption, 14, bold=True) + reveal(underline, 0.3)
+    )
+    return svg(f"AskTerm · {tag}", 64, content, width=201)
+
+
 def footer(repos, total):
     top = sorted(
         (r for r in repos if r["stargazerCount"]),
@@ -246,13 +268,14 @@ def footer(repos, total):
         panel(0, 0, 840, 116),
         label(23, 33, "$", 17, "accent", bold=True),
         label(43, 33, "git push origin main", 17, bold=True),
-        label(817, 33, names, 13, "stars", "end"),
-        label(23, 61, f"Writing objects: 100% ({total:,}/{total:,}), done.", 14, "sub"),
+        label(817, 33, names, 13, "sub", "end"),
+        reveal(label(23, 61, f"Writing objects: 100% ({total:,}/{total:,}), done.", 14, "sub"), 1.1),
     ]
     for i in range(56):
         block = f'<rect x="{24 + 11 * i}" y="80" width="9" height="10" rx="2" fill="var(--high)"/>'
         parts.append(reveal(block, i * 0.02))
-    parts.append(reveal(label(817, 90, "Everything up-to-date", 12, "accent", "end"), 1.2))
+    parts.append(reveal(label(802, 90, "Everything up-to-date", 12, "accent", "end"), 1.2))
+    parts.append(reveal('<rect x="810" y="79" width="7" height="13" fill="var(--accent)"/>', 1.4))
     return svg("git push origin main · Most starred original repositories: " + names, 116, "".join(parts))
 
 
@@ -277,6 +300,7 @@ def main(login):
     activity = bars(counts) + waffle(language_shares(repos)) + calendar(levels, today, total)
     stats = svg(title, 434, activity, style=LANGUAGE_STYLE)
     Path("assets/github-stats.svg").write_text(stats, encoding="utf-8")
+    Path("assets/askterm-release.svg").write_text(askterm_release(repos), encoding="utf-8")
     Path("assets/inzhir-footer.svg").write_text(footer(repos, total), encoding="utf-8")
 
 
