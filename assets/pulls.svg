@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="272" height="64" viewBox="0 0 272 64">
 <title>Pull requests</title>
 <style>
-  svg { --bg:#110f1b; --edge:#302743; --fg:#f6f3ff; --sub:#bbb2d0; --accent:#bd98ff;
-        --off:#251d37; --low:#51348a; --mid:#7950d2; --high:#9f70fa; --peak:#e3b8ff }
+  svg { --bg:#111b2d; --edge:#425975; --fg:#f8fbff; --sub:#c5d5ec; --accent:#a4e7ff;
+        --off:#26374f; --low:#295f9e; --mid:#337fd1; --high:#59b5f9; --peak:#a4e7ff; --stars:#ffd47c }
   @media (prefers-color-scheme:light) {
-    svg { --bg:#fbf9ff; --edge:#e5daf7; --fg:#211732; --sub:#605472; --accent:#6832bf;
-          --off:#eee8f9; --low:#c4abf5; --mid:#a077ef; --high:#7841d1; --peak:#43178b }
+    svg { --bg:#f7faff; --edge:#bfcee0; --fg:#111b2d; --sub:#425975; --accent:#195d9f;
+          --off:#e2ebf5; --low:#a4d8ff; --mid:#59b5f9; --high:#2874bf; --peak:#164883; --stars:#8b5305 }
   }
   text { font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace }
   @media (prefers-reduced-motion:no-preference) {
@@ -13,5 +13,5 @@
     .enter { animation:appear .32s ease-out backwards; animation-delay:var(--delay) }
   }
 </style>
-<rect x="0.5" y="0.5" width="271" height="63" rx="10" fill="var(--bg)" stroke="var(--edge)"/><path fill="#a477ed" fill-rule="evenodd" transform="translate(54.599999999999994 19)" d="M7 2a4 4 0 1 0 .1 8A4 4 0 0 0 7 2M6 9h2v7H6zM7 15a4 4 0 1 0 .1 8A4 4 0 0 0 7 15M18 15a4 4 0 1 0 .1 8A4 4 0 0 0 18 15M12 6l5-5v4q2 0 2 3v8h-2V8Q17 7 16 7v3z"/><text x="90.6" y="36" font-size="16" fill="var(--fg)" text-anchor="start" font-weight="bold">Pull requests</text><path stroke="var(--high)" stroke-dasharray="4 3" stroke-width="2" d="M90.6 42h124.8"/>
+<rect x="0.5" y="0.5" width="271" height="63" rx="10" fill="var(--bg)" stroke="var(--edge)"/><path fill="var(--high)" fill-rule="evenodd" transform="translate(54.599999999999994 19)" d="M7 2a4 4 0 1 0 .1 8A4 4 0 0 0 7 2M6 9h2v7H6zM7 15a4 4 0 1 0 .1 8A4 4 0 0 0 7 15M18 15a4 4 0 1 0 .1 8A4 4 0 0 0 18 15M12 6l5-5v4q2 0 2 3v8h-2V8Q17 7 16 7v3z"/><text x="90.6" y="36" font-size="16" fill="var(--fg)" text-anchor="start" font-weight="bold">Pull requests</text><path stroke="var(--high)" stroke-dasharray="4 3" stroke-width="2" d="M90.6 42h124.8"/>
 </svg>

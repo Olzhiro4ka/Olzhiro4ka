@@ -1,4 +1,4 @@
-<img src="assets/inzhir-cover.svg" width="100%" alt="INZHIR · Yaroslav Zhiroff · Machine learning, data analytics and local LLMs">
+<img src="assets/inzhir-cover.svg" width="100%" alt="INZHIR · Yaroslav Zhiroff · Machine learning, data analytics and local LLMs · A whole fig and a sliced fig in ASCII">
 
 <img src="assets/about.svg" width="100%" alt="Project log for AskTerm, llm.asm, MacPulse, Ilfa, DoorSound and Sugrob">
 

@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="414" height="173" viewBox="0 0 414 173">
 <title>AskTerm · Ask about Git changes in English or Russian. Preview shell commands or chat with Qwen3 locally on Apple Silicon.</title>
 <style>
-  svg { --bg:#110f1b; --edge:#302743; --fg:#f6f3ff; --sub:#bbb2d0; --accent:#bd98ff;
-        --off:#251d37; --low:#51348a; --mid:#7950d2; --high:#9f70fa; --peak:#e3b8ff }
+  svg { --bg:#111b2d; --edge:#425975; --fg:#f8fbff; --sub:#c5d5ec; --accent:#a4e7ff;
+        --off:#26374f; --low:#295f9e; --mid:#337fd1; --high:#59b5f9; --peak:#a4e7ff; --stars:#ffd47c }
   @media (prefers-color-scheme:light) {
-    svg { --bg:#fbf9ff; --edge:#e5daf7; --fg:#211732; --sub:#605472; --accent:#6832bf;
-          --off:#eee8f9; --low:#c4abf5; --mid:#a077ef; --high:#7841d1; --peak:#43178b }
+    svg { --bg:#f7faff; --edge:#bfcee0; --fg:#111b2d; --sub:#425975; --accent:#195d9f;
+          --off:#e2ebf5; --low:#a4d8ff; --mid:#59b5f9; --high:#2874bf; --peak:#164883; --stars:#8b5305 }
   }
   text { font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace }
   @media (prefers-reduced-motion:no-preference) {

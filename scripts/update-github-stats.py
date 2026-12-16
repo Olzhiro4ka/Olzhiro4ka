@@ -145,8 +145,15 @@ def bars(counts):
     return "".join(parts)
 
 
+LANGUAGE_STYLE = """
+  svg { --lang0:#337fd1; --lang1:#59b5f9; --lang2:#a4e7ff; --lang3:#ffd47c; --lang4:#c083b1; --lang5:#658091 }
+  @media (prefers-color-scheme:light) {
+    svg { --lang0:#295f9e; --lang1:#2784c9; --lang2:#278f9c; --lang3:#aa6c00; --lang4:#994b83; --lang5:#425975 }
+  }
+"""
+
+
 def waffle(shares):
-    colors = ["#8751e8", "#ba89ff", "#efaff6", "#a5c8ff", "#6457b8", "#4c2b71"]
     parts = [panel(451, 0, 389, 237), heading(472, 33, "repository languages")]
     if not shares:
         return "".join(parts) + label(472, 130, "No language data", color="sub")
@@ -155,7 +162,7 @@ def waffle(shares):
     for i, (name, share) in enumerate(shares):
         cumulative += share
         end = round(cumulative * 100)
-        color = colors[i]
+        color = f"var(--lang{i})"
         for n in range(first, end):
             row, col = divmod(n, 10)
             block = f'<rect x="{473 + col * 16}" y="{56 + row * 16}" width="14" height="14" rx="2" fill="{color}"/>'
@@ -239,7 +246,7 @@ def footer(repos, total):
         panel(0, 0, 840, 116),
         label(23, 33, "$", 17, "accent", bold=True),
         label(43, 33, "git push origin main", 17, bold=True),
-        label(817, 33, names, 13, "sub", "end"),
+        label(817, 33, names, 13, "stars", "end"),
         label(23, 61, f"Writing objects: 100% ({total:,}/{total:,}), done.", 14, "sub"),
     ]
     for i in range(56):
@@ -268,7 +275,8 @@ def main(login):
     }
     title = f"{total:,} contributions · " + " · ".join(f"{n:,} {k}" for k, n in counts.items())
     activity = bars(counts) + waffle(language_shares(repos)) + calendar(levels, today, total)
-    Path("assets/github-stats.svg").write_text(svg(title, 434, activity), encoding="utf-8")
+    stats = svg(title, 434, activity, style=LANGUAGE_STYLE)
+    Path("assets/github-stats.svg").write_text(stats, encoding="utf-8")
     Path("assets/inzhir-footer.svg").write_text(footer(repos, total), encoding="utf-8")
 
 
