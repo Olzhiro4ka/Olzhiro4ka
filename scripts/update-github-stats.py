@@ -179,44 +179,68 @@ def streaks(levels, today):
     return (current, end), (best, best_end)
 
 
+CALENDAR_STYLE = """
+  svg { --day0:#291b20; --day1:#76212c; --day2:#bc2933; --day3:#fb4842; --day4:#ff9983 }
+  @media (prefers-color-scheme:light) {
+    svg { --day0:#f1e6e3; --day1:#ffafa3; --day2:#fb6657; --day3:#d82d30; --day4:#8b1222 }
+  }
+"""
+
+
+def tile(x, y, intensity):
+    return f'<rect x="{x}" y="{y}" width="11" height="11" rx="2" fill="var(--day{intensity})"/>'
+
+
+def streak_dates(count, end):
+    if not end:
+        return ""
+    start = end - timedelta(days=count - 1)
+    return f"{start:%b %d} - {end:%b %d}" if count > 1 else f"{end:%b %d}"
+
+
 def calendar(levels, today, total):
     current, best = streaks(levels, today)
-    parts = [heading(4, "streak", "365 days / public + private", 285)]
-    for i, name in enumerate(("Mon", "Wed", "Fri")):
-        parts.append(label(21, 353 + 32 * i, name, 12, "sub"))
     first = today - timedelta(days=364)
     offset = (first.weekday() + 1) % 7
-    rows = [[] for _ in range(7)]
+    parts = [heading(4, "streak", "365 days / public + private", 285)]
+    cells = []
+    active_days = 0
     for i in range(365):
         day = first + timedelta(days=i)
         week, weekday = divmod(i + offset, 7)
-        x = 60 + week * 10.8
-        if day.day == 1 and week < 52:
-            parts.append(label(x, 314, day.strftime("%b"), 12, "sub"))
+        x = 67 + week * 14
+        if day.day == 1:
+            parts.append(label(min(x, 782), 388, day.strftime("%b"), 13, "sub"))
         level = levels.get(day, 0)
-        record = best[1] and 0 <= (best[1] - day).days < best[0]
-        glyph = "*" if record else ".:+#@"[level]
-        color = "fg" if record else ("line", "low", "mid", "high", "peak")[level]
-        rows[weekday].append(label(round(x, 1), 337 + 16 * weekday, glyph, 17, color, bold=True))
-    for index, row in enumerate(rows):
-        parts.append(reveal("".join(row), 0.06 * index, 1.1, 53))
-    parts.extend(
-        [
-            label(60, 467, "less   . : + # @   more", 13, "sub"),
-            label(624, 467, "*  longest streak", 13, "sub", "end"),
-            label(657, 321, f"{total:,}", 23, "accent", bold=True),
-            label(657, 339, "contributions", 13, "sub"),
-        ]
-    )
-    for i, (name, (count, end)) in enumerate([("current", current), ("longest", best)]):
-        y = 376 + i * 58
-        dates = ""
-        if end:
-            start = end - timedelta(days=count - 1)
-            dates = f"{start:%b %d} - {end:%b %d}"
-        unit = "day" if count == 1 else "days"
-        parts.append(label(657, y, f"{count} {unit}", 18, bold=True))
-        parts.append(label(657, y + 18, name + " " + dates, 12, "sub"))
+        if level:
+            active_days += 1
+        cells.append(tile(x, 401 + weekday * 14, level))
+
+    def duration(count):
+        return f"{count} day" if count == 1 else f"{count} days"
+
+    count, end = current
+    parts.append(label(21, 322, "current streak", 14, "sub"))
+    if count and current == best:
+        parts.append(label(153, 322, "[best]", 14, "accent"))
+    elif best[0]:
+        record = f"longest {duration(best[0])} / {streak_dates(*best)}"
+        parts.append(label(324, 525, record, 13, "sub"))
+    parts.append(label(21, 355, duration(count), 26, "accent", bold=True))
+    parts.append(label(163, 353, streak_dates(count, end), 14, "sub"))
+    parts.append(label(372, 322, "contributions", 14, "sub"))
+    parts.append(label(372, 355, f"{total:,}", 26, bold=True))
+    parts.append(label(602, 322, "active days", 14, "sub"))
+    parts.append(label(602, 355, active_days, 26, bold=True))
+
+    for index, name in enumerate(("Mon", "Wed", "Fri")):
+        parts.append(label(21, 425 + 28 * index, name, 13, "sub"))
+    parts.append(reveal("".join(cells), 0.1, 1.05, 53))
+    parts.append(label(67, 525, f"{first:%b %d, %Y} - {today:%b %d, %Y}", 13, "sub"))
+    parts.append(label(651, 525, "less", 13, "sub"))
+    for level in range(5):
+        parts.append(tile(692 + 14 * level, 515, level))
+    parts.append(label(806, 525, "more", 13, "sub", "end"))
     return "".join(parts)
 
 
@@ -270,7 +294,7 @@ def main(login):
     }
     title = f"{total:,} contributions / " + " / ".join(f"{n:,} {k}" for k, n in counts.items())
     activity = bars(counts) + languages(language_shares(repos)) + calendar(levels, today, total)
-    stats = svg(title, 489, activity)
+    stats = svg(title, 545, activity, style=CALENDAR_STYLE)
     Path("assets/github-stats.svg").write_text(stats, encoding="utf-8")
     Path("assets/askterm-release.svg").write_text(askterm_release(repos), encoding="utf-8")
     Path("assets/inzhir-footer.svg").write_text(footer(repos, total), encoding="utf-8")
