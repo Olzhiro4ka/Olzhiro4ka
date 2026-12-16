@@ -22,16 +22,51 @@
     .print, .noise { transform-box:fill-box; animation:print var(--time) steps(var(--steps)) var(--start) backwards }
     .noise { animation-name:scan; animation-fill-mode:none }
     @keyframes blink { 50% {opacity:0} }
-    .cursor { animation:blink .8s step-end 4 }
+    .cursor { animation:blink 1.2s step-end infinite }
   }
 
   .figs text { font-family:monospace; font-weight:bold }
   @media (prefers-color-scheme:light) {
     .figs { filter:brightness(.77) saturate(1.23) }
   }
+
+  .sky { opacity:0 }
+  @media (prefers-reduced-motion:no-preference) {
+    @keyframes glint {
+      0%, 100% { opacity:.12; transform:scale(.55) }
+      48% { opacity:.5 }
+      62% { opacity:1; transform:scale(1.12) }
+      77% { opacity:.35 }
+    }
+    .sky { animation:appear 1s 1.2s both }
+    @keyframes appear { from {opacity:0} to {opacity:1} }
+    .sky text {
+      transform-box:fill-box; transform-origin:center;
+      animation:glint var(--period) ease-in-out var(--phase) infinite;
+    }
+    @keyframes ember {
+      0%, 17%, 100% { filter:brightness(1) }
+      8% { filter:brightness(1.45) }
+    }
+    .figs .print {
+      animation:print var(--time) steps(var(--steps)) var(--start) backwards,
+                ember 6s ease-in-out var(--phase) infinite;
+    }
+  }
 </style>
+<g class="sky" aria-hidden="true">
+  <text x="36" y="103" font-size="13" fill="var(--accent)" style="--period:3.3s;--phase:-2.5s">+</text>
+  <text x="60" y="56" font-size="19" fill="var(--peak)" style="--period:4.7s;--phase:-2.1s">*</text>
+  <text x="83" y="74" font-size="16" fill="var(--high)" style="--period:2.8s;--phase:-1s">.</text>
+  <text x="143" y="34" font-size="12" fill="var(--high)" style="--period:3.6s;--phase:-3s">+</text>
+  <text x="168" y="86" font-size="16" fill="var(--accent)" style="--period:4.2s;--phase:-1.25s">*</text>
+  <text x="198" y="54" font-size="19" fill="var(--peak)" style="--period:2.9s;--phase:-2.8s">.</text>
+  <text x="295" y="56" font-size="16" fill="var(--high)" style="--period:4.1s;--phase:-0.4s">+</text>
+  <text x="309" y="96" font-size="15" fill="var(--accent)" style="--period:3s;--phase:-2s">.</text>
+  <text x="28" y="143" font-size="14" fill="var(--high)" style="--period:3.5s;--phase:-1.9s">.</text>
+</g>
 <g class="figs" transform="translate(-355 14) scale(.93 1.02)">
-<g class="print" style="--time:.92s;--steps:58;--start:0.00s">
+<g class="print" style="--time:.92s;--steps:58;--start:0.00s;--phase:1.45s">
   <text x="661.4 666.2 671" y="33" font-size="8.4" fill="#ff9075">|/|</text>
   <text x="656.6 661.4" y="68.2" font-size="8.4" fill="#b82231">;:</text>
   <text x="632.6 637.4 642.2 647" y="89.32" font-size="8.4" fill="#ff6856">+#%%</text>
@@ -51,7 +86,7 @@
   <text x="529.2 533.4 537.6" y="191.88" font-size="7.4" fill="#ff4d43">:%#</text>
   <text x="466.2 470.4 474.6 478.8" y="204.2" font-size="7.4" fill="#d41626">;x:;</text>
 </g>
-<g class="print" style="--time:.92s;--steps:58;--start:0.06s">
+<g class="print" style="--time:.92s;--steps:58;--start:0.06s;--phase:1.57s">
   <text x="661.4 666.2" y="40.04" font-size="8.4" fill="#ff9075">||</text>
   <text x="637.4 666.2" y="75.24" font-size="8.4" fill="#cd1927">;.</text>
   <text x="656.6 661.4 666.2 671" y="89.32" font-size="8.4" fill="#b82231">;;;.</text>
@@ -71,7 +106,7 @@
   <text x="420 529.2" y="198.04" font-size="7.4" fill="#e53636">:+</text>
   <text x="483 491.4" y="204.2" font-size="7.4" fill="#ffb39a">+o</text>
 </g>
-<g class="print" style="--time:.92s;--steps:58;--start:0.11s">
+<g class="print" style="--time:.92s;--steps:58;--start:0.11s;--phase:1.69s">
   <text x="656.6 661.4 666.2" y="47.08" font-size="8.4" fill="#ff9075">/|:</text>
   <text x="642.2" y="75.24" font-size="8.4" fill="#ef2830">x</text>
   <text x="613.4 680.6" y="96.36" font-size="8.4" fill="#cd1927">.:</text>
@@ -91,7 +126,7 @@
   <text x="424.2 428.4 432.6" y="198.04" font-size="7.4" fill="#ff8a6e">:%:</text>
   <text x="457.8 491.4" y="210.36" font-size="7.4" fill="#e53636">+=</text>
 </g>
-<g class="print" style="--time:.92s;--steps:58;--start:0.17s">
+<g class="print" style="--time:.92s;--steps:58;--start:0.17s;--phase:1.81s">
   <text x="651.8 656.6 661.4 666.2" y="54.12" font-size="8.4" fill="#ff9075">!|/!</text>
   <text x="647 651.8" y="75.24" font-size="8.4" fill="#ff6856">+%</text>
   <text x="618.2 656.6 661.4 666.2 671 675.8" y="96.36" font-size="8.4" fill="#b82231">.;;::;</text>
@@ -111,7 +146,7 @@
   <text x="436.8 453.6 457.8 462 483 487.2 512.4" y="198.04" font-size="7.4" fill="#ff352e">%%&amp;&amp;&amp;ss</text>
   <text x="462 466.2 470.4 478.8 483 487.2" y="210.36" font-size="7.4" fill="#ff8a6e">%+::+#</text>
 </g>
-<g class="print" style="--time:.92s;--steps:58;--start:0.22s">
+<g class="print" style="--time:.92s;--steps:58;--start:0.22s;--phase:1.93s">
   <text x="647 666.2" y="61.16" font-size="8.4" fill="#cd1927">..</text>
   <text x="656.6 661.4" y="75.24" font-size="8.4" fill="#b82231">;.</text>
   <text x="623 647 651.8" y="96.36" font-size="8.4" fill="#ef2830">+++</text>
@@ -131,7 +166,7 @@
   <text x="441 445.2 449.4 466.2 470.4 474.6 491.4 495.6 499.8 504" y="198.04" font-size="7.4" fill="#d41626">:.::x;..x;</text>
   <text x="474.6" y="210.36" font-size="7.4" fill="#d41626">x</text>
 </g>
-<g class="print" style="--time:.92s;--steps:58;--start:0.28s">
+<g class="print" style="--time:.92s;--steps:58;--start:0.28s;--phase:2.05s">
   <text x="651.8" y="61.16" font-size="8.4" fill="#ff6856">#</text>
   <text x="632.6 656.6 661.4 666.2" y="82.28" font-size="8.4" fill="#b82231">;;..</text>
   <text x="627.8 632.6 637.4 642.2" y="96.36" font-size="8.4" fill="#ff6856">+%%%</text>
@@ -150,7 +185,7 @@
   <text x="415.8 420" y="191.88" font-size="7.4" fill="#ff8a6e">+#</text>
   <text x="478.8 508.2" y="198.04" font-size="7.4" fill="#ffb39a">*+</text>
 </g>
-<g class="print" style="--time:.92s;--steps:58;--start:0.33s">
+<g class="print" style="--time:.92s;--steps:58;--start:0.33s;--phase:2.17s">
   <text x="656.6" y="61.16" font-size="8.4" fill="#ef2830">:</text>
   <text x="637.4 651.8" y="82.28" font-size="8.4" fill="#ef2830">+:</text>
   <text x="603.8 685.4" y="103.4" font-size="8.4" fill="#cd1927">.;</text>
@@ -169,7 +204,7 @@
   <text x="424.2 428.4" y="191.88" font-size="7.4" fill="#ff6552">;.</text>
   <text x="516.6 520.8 525" y="198.04" font-size="7.4" fill="#ff4d43">+#%</text>
 </g>
-<g class="print" style="--time:.92s;--steps:58;--start:0.39s">
+<g class="print" style="--time:.92s;--steps:58;--start:0.39s;--phase:2.29s">
   <text x="661.4" y="61.16" font-size="8.4" fill="#b82231">:</text>
   <text x="642.2 647" y="82.28" font-size="8.4" fill="#ff6856">++</text>
   <text x="608.6 656.6 661.4 666.2 671 675.8 680.6" y="103.4" font-size="8.4" fill="#b82231">.:;.;;:</text>
@@ -188,7 +223,7 @@
   <text x="432.6 436.8 453.6 474.6 499.8" y="191.88" font-size="7.4" fill="#ff352e">s%s&amp;&amp;</text>
   <text x="441 508.2" y="204.2" font-size="7.4" fill="#e53636">+=</text>
 </g>
-<g class="print" style="--time:.92s;--steps:58;--start:0.44s">
+<g class="print" style="--time:.92s;--steps:58;--start:0.44s;--phase:2.41s">
   <text x="642.2 666.2" y="68.2" font-size="8.4" fill="#cd1927">;;</text>
   <text x="623" y="89.32" font-size="8.4" fill="#cd1927">.</text>
   <text x="613.4 618.2 647 651.8" y="103.4" font-size="8.4" fill="#ef2830">x==+</text>
@@ -207,7 +242,7 @@
   <text x="441 445.2 449.4 462 466.2 470.4 483 487.2 491.4 495.6 516.6 520.8" y="191.88" font-size="7.4" fill="#d41626">:;x...;:....</text>
   <text x="445.2 449.4 453.6 495.6 499.8 504" y="204.2" font-size="7.4" fill="#ff8a6e">+:#%:%</text>
 </g>
-<g class="print" style="--time:.92s;--steps:58;--start:0.49s">
+<g class="print" style="--time:.92s;--steps:58;--start:0.49s;--phase:2.53s">
   <text x="647 651.8" y="68.2" font-size="8.4" fill="#ff6856">%#</text>
   <text x="627.8 651.8" y="89.32" font-size="8.4" fill="#ef2830">:=</text>
   <text x="623 627.8 632.6 637.4 642.2" y="103.4" font-size="8.4" fill="#ff6856">+x%##</text>

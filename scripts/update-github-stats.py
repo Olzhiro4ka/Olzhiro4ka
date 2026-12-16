@@ -253,6 +253,56 @@ def askterm_release(repos):
     return shortcut("AskTerm releases")
 
 
+# The cat stays in the gap between the contribution count and the shell prompt.
+FOOTER_STYLE = """
+  .chase { display:none }
+  @media (prefers-reduced-motion:no-preference) {
+    .chase { display:inline; --lap:14s }
+    @keyframes run {
+      0%, 10%, 96%, 100% { transform:translateX(0) }
+      26%, 30% { transform:translateX(102px) }
+      44%, 59% { transform:translateX(252px) }
+      75%, 81% { transform:translateX(153px) }
+    }
+    @keyframes target {
+      0%, 4%, 100% { transform:translate(0,0) }
+      15%, 25% { transform:translate(105px,-6px) }
+      35%, 44% { transform:translate(253px,0) }
+      47% { transform:translate(242px,-32px) }
+      49% { transform:translate(203px,-34px) }
+      51% { transform:translate(165px,-32px) }
+      54% { transform:translate(162px,0) }
+      66%, 73% { transform:translate(42px,-6px) }
+      86%, 92% { transform:translate(-96px,0) }
+      94% { transform:translate(-86px,-32px) }
+      96% { transform:translate(-49px,-34px) }
+      98% { transform:translate(-10px,-32px) }
+    }
+    @keyframes bounce { 50% { transform:translateY(-3px) } }
+    @keyframes look { 0%, 96%, 100% { transform:translateX(2px) } 49%, 94% { transform:translateX(-2px) } }
+    .cat { animation:run var(--lap) ease-in-out infinite }
+    .eyes { animation:look var(--lap) step-end infinite }
+    .ears { animation:bounce 1s steps(3) infinite }
+    .laser { animation:target var(--lap) ease-in-out infinite }
+  }
+"""
+
+
+def cat_chase():
+    head = label(-21, 0, "/\\_/\\", 14, "sub")
+    head += label(-30, 13, "(     )", 14, "sub")
+    head += '<g class="eyes">' + label(-13, 13, "o.o", 14, "accent", bold=True) + "</g>"
+    cat = '<g class="ears">' + head + "</g>" + label(-21, 26, "> ^ <", 14, "sub")
+    return (
+        '<g class="chase" transform="translate(473 98)" aria-hidden="true">'
+        '<g class="cat">'
+        + cat
+        + '</g><g class="laser">'
+        + label(44, 20, "*", 17, "accent", bold=True)
+        + "</g></g>"
+    )
+
+
 def footer(repos, total):
     top = sorted(
         (r for r in repos if r["stargazerCount"]),
@@ -270,9 +320,15 @@ def footer(repos, total):
         reveal(
             label(21, 100, f"# {total:,} contributions in the last 365 days", 14, "sub"), 1.65, 0.6, 43
         ),
+        cat_chase(),
         '<g class="cursor">' + label(820, 100, "$ _", 16, "accent", "end", True) + "</g>",
     ]
-    return svg("git push origin main / most starred original repositories: " + names, 122, "".join(parts))
+    return svg(
+        "git push origin main / most starred original repositories: " + names,
+        137,
+        "".join(parts),
+        style=FOOTER_STYLE,
+    )
 
 
 def main(login):
