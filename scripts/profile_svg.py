@@ -1,18 +1,30 @@
-"""Small SVG primitives shared by the profile panels."""
+"""Text-only SVG components for the GitHub profile."""
 
 from html import escape
 
 STYLE = """
-  svg { --bg:#100b0e; --edge:#302026; --fg:#fff6f5; --sub:#c4afb1; --accent:#ff5953;
-        --off:#29151a; --low:#791522; --mid:#bd1d29; --high:#f42e33; --peak:#ff8974 }
+  svg { --bg:#100b0e; --fg:#fff5ee; --sub:#c7afb1; --line:#92464a;
+        --accent:#ff5953; --low:#bc3941; --mid:#ff3839; --high:#ff735d; --peak:#ffc6a5 }
   @media (prefers-color-scheme:light) {
-    svg { --bg:#fffaf6; --edge:#e8d7d4; --fg:#29181b; --sub:#695456; --accent:#b81525;
-          --off:#f4e4e0; --low:#ffaaa1; --mid:#ff6357; --high:#d9232b; --peak:#8b0d20 }
+    svg { --bg:#fffaf6; --fg:#29181b; --sub:#695456; --line:#bf7871;
+          --accent:#c11621; --low:#c85e53; --mid:#e02c2b; --high:#a61822; --peak:#5f0c1a }
   }
-  text { font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace }
+  svg { background:var(--bg) }
+  text { font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace; white-space:pre }
+  .noise { opacity:0 }
   @media (prefers-reduced-motion:no-preference) {
-    @keyframes appear { from {opacity:0} to {opacity:1} }
-    .enter { animation:appear .32s ease-out backwards; animation-delay:var(--delay) }
+    @keyframes print {
+      from { clip-path:inset(-5% 100% -5% -5%) }
+      to { clip-path:inset(-5% 0 -5% -5%) }
+    }
+    @keyframes scan {
+      from { clip-path:inset(-5% 86% -5% 0); opacity:1 }
+      to { clip-path:inset(-5% -14% -5% 100%); opacity:1 }
+    }
+    .print, .noise { transform-box:fill-box; animation:print var(--time) steps(var(--steps)) var(--start) backwards }
+    .noise { animation-name:scan; animation-fill-mode:none }
+    @keyframes blink { 50% {opacity:0} }
+    .cursor { animation:blink .8s step-end 4 }
   }
 """
 
@@ -26,14 +38,7 @@ def svg(title, height, content, width=840, style=""):
 """
 
 
-def panel(x, y, width, height):
-    return (
-        f'<rect x="{x + 0.5}" y="{y + 0.5}" width="{width - 1}" height="{height - 1}" '
-        'rx="10" fill="var(--bg)" stroke="var(--edge)"/>'
-    )
-
-
-def label(x, y, value, size=14, color="fg", anchor="start", bold=False):
+def label(x, y, value, size=15, color="fg", anchor="start", bold=False):
     weight = ' font-weight="bold"' if bold else ""
     return (
         f'<text x="{x}" y="{y}" font-size="{size}" fill="var(--{color})" '
@@ -41,11 +46,23 @@ def label(x, y, value, size=14, color="fg", anchor="start", bold=False):
     )
 
 
-def heading(x, y, title):
-    return f'<rect x="{x}" y="{y - 11}" width="10" height="10" rx="2" fill="var(--high)"/>' + label(
-        x + 19, y, title, 18, bold=True
-    )
+def reveal(content, delay=0, duration=0.55, steps=36, noise=""):
+    """Print a row in discrete character steps, optionally preceded by a band of glyphs."""
+    timing = f"--start:{delay:.2f}s;--time:{duration:.2f}s;--steps:{steps}"
+    overlay = f'<g class="noise" aria-hidden="true">{noise}</g>' if noise else ""
+    return f'<g style="{timing}">{overlay}<g class="print">{content}</g></g>\n'
 
 
-def reveal(content, delay):
-    return f'<g class="enter" style="--delay:{delay:.2f}s">{content}</g>'
+def heading(number, name, command, y=29):
+    left = label(20, y, f"[{number:02}]", 15, "accent", bold=True)
+    left += label(69, y, name, 18, bold=True)
+    x = 89 + 11 * len(name)
+    end = 800 - len(command) * 8.5
+    rule = label(x, y, "-" * int((end - x) / 8.5), 14, "line")
+    right = label(820, y, command, 14, "sub", "end")
+    return left + reveal(rule + right, 0, 0.6, 70)
+
+
+def shortcut(caption):
+    text = label(100, 30, f"[ {caption} ]", 14.5, "accent", "middle", True)
+    return svg(caption, 48, reveal(text, 0, 0.4, len(caption) + 4), width=201)

@@ -1,17 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="46" viewBox="0 0 840 46">
-<title>Selected public projects</title>
+<title>Selected projects</title>
 <style>
-  svg { --bg:#100b0e; --edge:#302026; --fg:#fff6f5; --sub:#c4afb1; --accent:#ff5953;
-        --off:#29151a; --low:#791522; --mid:#bd1d29; --high:#f42e33; --peak:#ff8974 }
+  svg { --bg:#100b0e; --fg:#fff5ee; --sub:#c7afb1; --line:#92464a;
+        --accent:#ff5953; --low:#bc3941; --mid:#ff3839; --high:#ff735d; --peak:#ffc6a5 }
   @media (prefers-color-scheme:light) {
-    svg { --bg:#fffaf6; --edge:#e8d7d4; --fg:#29181b; --sub:#695456; --accent:#b81525;
-          --off:#f4e4e0; --low:#ffaaa1; --mid:#ff6357; --high:#d9232b; --peak:#8b0d20 }
+    svg { --bg:#fffaf6; --fg:#29181b; --sub:#695456; --line:#bf7871;
+          --accent:#c11621; --low:#c85e53; --mid:#e02c2b; --high:#a61822; --peak:#5f0c1a }
   }
-  text { font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace }
+  svg { background:var(--bg) }
+  text { font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace; white-space:pre }
+  .noise { opacity:0 }
   @media (prefers-reduced-motion:no-preference) {
-    @keyframes appear { from {opacity:0} to {opacity:1} }
-    .enter { animation:appear .32s ease-out backwards; animation-delay:var(--delay) }
+    @keyframes print {
+      from { clip-path:inset(-5% 100% -5% -5%) }
+      to { clip-path:inset(-5% 0 -5% -5%) }
+    }
+    @keyframes scan {
+      from { clip-path:inset(-5% 86% -5% 0); opacity:1 }
+      to { clip-path:inset(-5% -14% -5% 100%); opacity:1 }
+    }
+    .print, .noise { transform-box:fill-box; animation:print var(--time) steps(var(--steps)) var(--start) backwards }
+    .noise { animation-name:scan; animation-fill-mode:none }
+    @keyframes blink { 50% {opacity:0} }
+    .cursor { animation:blink .8s step-end 4 }
   }
 </style>
-<rect x="21" y="20" width="10" height="10" rx="2" fill="var(--high)"/><text x="40" y="31" font-size="18" fill="var(--fg)" text-anchor="start" font-weight="bold">projects</text><text x="135" y="31" font-size="14" fill="var(--sub)" text-anchor="start">gh repo list Olzhiro4ka</text>
+<text x="20" y="29" font-size="15" fill="var(--accent)" text-anchor="start" font-weight="bold">[05]</text><text x="69" y="29" font-size="18" fill="var(--fg)" text-anchor="start" font-weight="bold">projects</text><g style="--start:0.00s;--time:0.60s;--steps:70"><g class="print"><text x="177" y="29" font-size="14" fill="var(--line)" text-anchor="start">------------------------------------------------</text><text x="820" y="29" font-size="14" fill="var(--sub)" text-anchor="end">$ gh repo list Olzhiro4ka</text></g></g>
+
 </svg>
