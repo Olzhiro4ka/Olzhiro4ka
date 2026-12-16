@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="44" viewBox="0 0 840 44">
+<title>llm.asm #424 · Stream Qwen3 output from text prompts · merged Dec 16</title>
+<style>
+  svg { --bg:#100b0e; --fg:#fff5ee; --sub:#c7afb1; --line:#92464a;
+        --accent:#ff5953; --low:#bc3941; --mid:#ff3839; --high:#ff735d; --peak:#ffc6a5 }
+  @media (prefers-color-scheme:light) {
+    svg { --bg:#fffaf6; --fg:#29181b; --sub:#695456; --line:#bf7871;
+          --accent:#c11621; --low:#c85e53; --mid:#e02c2b; --high:#a61822; --peak:#5f0c1a }
+  }
+  svg { background:var(--bg) }
+  text { font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace; white-space:pre }
+  .noise { opacity:0 }
+  @media (prefers-reduced-motion:no-preference) {
+    @keyframes print {
+      from { clip-path:inset(-5% 100% -5% -5%) }
+      to { clip-path:inset(-5% 0 -5% -5%) }
+    }
+    @keyframes scan {
+      from { clip-path:inset(-5% 86% -5% 0); opacity:1 }
+      to { clip-path:inset(-5% -14% -5% 100%); opacity:1 }
+    }
+    .print, .noise { transform-box:fill-box; animation:print var(--time) steps(var(--steps)) var(--start) backwards }
+    .noise { animation-name:scan; animation-fill-mode:none }
+    @keyframes blink { 50% {opacity:0} }
+    .cursor { animation:blink .8s step-end 4 }
+  }
+</style>
+<text x="21" y="22" font-size="21" fill="var(--accent)" text-anchor="start" font-weight="bold">*</text><text x="22" y="31" font-size="13" fill="var(--line)" text-anchor="start">|\</text><text x="22" y="42" font-size="13" fill="var(--line)" text-anchor="start">|/</text><g style="--start:0.18s;--time:0.70s;--steps:75"><g class="print"><text x="60" y="21" font-size="16" fill="var(--fg)" text-anchor="start" font-weight="bold">llm.asm</text><text x="158" y="21" font-size="15" fill="var(--accent)" text-anchor="start" font-weight="bold">#424</text><text x="225" y="21" font-size="15" fill="var(--fg)" text-anchor="start">Stream Qwen3 output from text prompts</text><text x="765" y="21" font-size="14" fill="var(--sub)" text-anchor="end">Dec 16</text><text x="819" y="21" font-size="15" fill="var(--accent)" text-anchor="end" font-weight="bold">-&gt;</text></g></g>
+
+</svg>

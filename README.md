@@ -1,6 +1,14 @@
 <img src="assets/inzhir-cover.svg" width="100%" alt="INZHIR / Yaroslav Zhiroff / Machine learning, data analytics and local LLMs / A whole fig and a sliced fig in ASCII">
 
-<img src="assets/about.svg" width="100%" alt="Project log for AskTerm, llm.asm, MacPulse, Ilfa, DoorSound and Sugrob">
+<!-- merged-prs -->
+<p>
+<img src="assets/about.svg" width="100%" align="top" alt="Merged pull requests">
+<a href="https://github.com/alesha-pro/llm.asm/pull/425"><img src="assets/pr-1.svg" width="100%" align="top" alt="llm.asm #425 · Parallelize Q8 projections on macOS · merged Dec 16"></a>
+<a href="https://github.com/alesha-pro/llm.asm/pull/424"><img src="assets/pr-2.svg" width="100%" align="top" alt="llm.asm #424 · Stream Qwen3 output from text prompts · merged Dec 16"></a>
+<a href="https://github.com/alesha-pro/llm.asm/pull/416"><img src="assets/pr-3.svg" width="100%" align="top" alt="llm.asm #416 · Enable Q4 and prefill builds on Apple Silicon · merged Dec 16"></a>
+<a href="https://github.com/Olzhiro4ka/homebrew-askterm/pull/1"><img src="assets/pr-4.svg" width="100%" align="top" alt="AskTerm #1 · Add offline Git tools and Qwen3 runtime options · merged Dec 15"></a>
+</p>
+<!-- /merged-prs -->
 
 <img src="assets/stack.svg" width="100%" alt="Python, PyTorch, NumPy, pandas, scikit-learn, Matplotlib, PostgreSQL, FastAPI, ML, Analytics, TypeScript, React, SQLite, Bash, Docker and Git">
 
